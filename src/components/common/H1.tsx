@@ -1,4 +1,3 @@
-import React from "react";
 
 const H1 = ({ title }: { title: string }) => {
   return (

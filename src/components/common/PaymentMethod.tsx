@@ -1,4 +1,3 @@
-import React from "react";
 import { Button } from "../ui/button";
 
 const PaymentMethod = ({ title, img }: { title: string; img: string }) => {
